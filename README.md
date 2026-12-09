@@ -91,7 +91,7 @@ No build tools or package installations are required.
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/Piyushtiwari919/Portfolio-Website.git
+   git clone https://github.com/Piyushtiwari919/PiyushCodes.git
    cd Portfolio-Website
    ```
 
