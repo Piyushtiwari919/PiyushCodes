@@ -1,207 +1,629 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
-    <title>Piyush | Full Stack Developer</title>
-    <link rel="shortcut icon" href="Images/portfolio-logo-img.png" type="image/x-icon">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Source+Code+Pro:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Piyush Tiwari — Full Stack Software Engineer building distributed backends, real-time web applications, and applied AI systems."
+    />
+    <title>Piyush Tiwari | Full Stack Engineer</title>
+    <link
+      rel="shortcut icon"
+      href="Images/portfolio-logo-img.png"
+      type="image/x-icon"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Source+Code+Pro:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Signature Fixed Social Sidebar (Preserved) -->
+    <aside class="fixed-social-sidebar" aria-label="Social Links">
+      <div class="line-div"></div>
+      <div class="social-icons">
+        <a
+          href="https://www.linkedin.com/in/piyush-tiwari919/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
+          title="LinkedIn"
+        >
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+        <a
+          href="https://github.com/Piyushtiwari919"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+          title="GitHub"
+        >
+          <i class="fa-brands fa-github"></i>
+        </a>
+      </div>
+    </aside>
 
-    <div class="fixed-social-sidebar">
-        <div class="line-div"></div>
-        <div class="social-icons">
-            <a href="https://www.linkedin.com/in/piyush-tiwari919/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-            <a href="https://github.com/Piyushtiwari919" target="_blank" aria-label="Github"><i class="fa-brands fa-github"></i></a>
-        </div>
-    </div>
+    <!-- Top Navigation Bar (Preserved Top-Line Structure) -->
+    <nav class="navbar" aria-label="Primary Navigation">
+      <div class="nav-content">
+        <a href="#top" class="name-div" aria-label="Piyush Tiwari Home">
+          <p>&lt;Piyush /&gt;</p>
+        </a>
 
-    <nav class="navbar">
-        <div class="nav-content">
-            <div class="name-div">
-                <p>&lt;Piyush /&gt;</p>
-            </div>
-            <div class="menu-toggle" id="mobile-menu">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
-            <div class="location-div">
-                <a href="index.html" class="active">Home</a>
-                <a href="#about-me">About</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact-id">Contact</a>
-            </div>
+        <button
+          class="menu-toggle"
+          id="mobile-menu"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+
+        <div class="location-div" id="nav-links">
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#writing">Writing</a>
+          <a href="#achievements">Achievements</a>
+          <a href="#contact-id">Contact</a>
+          <a
+            href="resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="nav-resume-btn"
+            >Resume</a
+          >
         </div>
+      </div>
     </nav>
 
-    <main class="container">
-        
-        <section class="about-short">
-            <p class="greeting">Hi, I'm Piyush</p>
-            <h1>I am a <span class="highlight-text">Full Stack Developer</span> <br> and Python Programmer.</h1>
-            <p class="about-short-p">I craft robust logic in <span class="code-span">JavaScript</span> and solve complex problems using <span class="code-span">Python</span></p>
-            <a href="#contact-id" class="cta-button">Let's Connect <i class="fa-solid fa-arrow-right"></i></a>
-        </section>
+    <main class="container" id="top">
+      <!-- Hero Section -->
+      <section class="about-short">
+        <p class="greeting">Hi, I'm Piyush Tiwari</p>
+        <h1>
+          I engineer <span class="highlight-text">full-stack systems</span
+          ><br />built for real-world scale.
+        </h1>
+        <p class="about-short-p">
+          Computer Science undergrad &amp; open-source contributor focused on
+          decoupled backends in
+          <span class="code-span">Node.js</span>,
+          <span class="code-span">Python</span>, and
+          <span class="code-span">Redis</span>—paired with crisp, responsive
+          interfaces in <span class="code-span">React</span>.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="cta-button cta-primary">
+            View Projects <i class="fa-solid fa-arrow-down"></i>
+          </a>
+          <a
+            href="resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cta-button cta-secondary"
+          >
+            <i class="fa-regular fa-file-lines"></i> View Resume
+          </a>
+          <a href="#contact-id" class="cta-button cta-ghost">
+            Contact Me <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </section>
 
-        <section class="my-projects" id="projects">
-            <div class="section-header">
-                <h2>Featured Projects</h2>
-                <a href="projects.html" class="view-all">View All <i class="fa-solid fa-arrow-right-long"></i></a>
-            </div>
-            
-            <div class="flexible-class">
-                <div class="projects-all">
-                    <div class="img-wrapper">
-                        <img src="Images/echostream-img.avif" alt="EchoStream AI Dashboard" onerror="this.src='https://images.unsplash.com/photo-1620712943543-bcc4688e7485?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'"> 
-                    </div>
-                    <div class="project-info">
-                        <div class="project-header">
-                            <p class="project-title">EchoStream AI</p>
-                            <div class="project-links">
-                                <a href="https://github.com/Piyushtiwari919/EchoStream" target="_blank" title="View Code"><i class="fa-brands fa-github"></i></a>
-                            </div>
-                        </div>
-                        <p class="project-content">An intelligent media discovery platform using Gemini AI to understand user intent and solve choice paralysis.</p>
-                        <div class="tech-stack">
-                            <span class="project-lang">React</span>
-                            <span class="project-lang">Gemini API</span>
-                            <span class="project-lang">Redux</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="projects-all">
-                    <div class="img-wrapper">
-                        <img src="Images/weather-app-img.jpg" alt="weather app" onerror="this.src='https://images.unsplash.com/photo-1592210454359-9043f067919b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'"> 
-                    </div>
-                    <div class="project-info">
-                        <div class="project-header">
-                            <p class="project-title">Weather App</p>
-                            <div class="project-links">
-                                <a href="https://weather-web-app-theta-silk.vercel.app/" target="_blank" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                            </div>
-                        </div>
-                        <p class="project-content">A responsive weather dashboard providing real-time forecasting.</p>
-                        <div class="tech-stack">
-                            <span class="project-lang">HTML</span>
-                            <span class="project-lang">CSS</span>
-                            <span class="project-lang">JS</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+      <!-- Featured Projects Section -->
+      <section class="my-projects" id="projects">
+        <div class="section-header">
+          <h2>Featured Projects</h2>
+          <a href="projects.html" class="view-all"
+            >All Projects <i class="fa-solid fa-arrow-right-long"></i
+          ></a>
+        </div>
 
-        <section class="my-skills">
-            <h2>Technical Skills</h2>
-            <div class="skills-div">
-                
-                <div class="skills-inside">
-                    <h3><i class="fa-solid fa-code"></i> Languages</h3>
-                    <div class="chip-container">
-                        <p>JavaScript (ES6+)</p>
-                        <p>Python</p>
-                        <p>HTML5</p>
-                        <p>CSS3</p>
-                    </div>
-                </div>
-        
-                <div class="skills-inside">
-                    <h3><i class="fa-solid fa-layer-group"></i> Frameworks</h3>
-                    <div class="chip-container">
-                        <p class="highlight">React.js</p>
-                        <p>Redux</p>
-                        <p class="highlight">Node.js</p>
-                        <p>Express.js</p>
-                        <p>Tailwind CSS</p>
-                        <p>Material UI</p>
-                    </div>
-                </div>
-        
-                <div class="skills-inside">
-                    <h3><i class="fa-solid fa-cloud"></i> Cloud & DB</h3>
-                    <div class="chip-container">
-                        <p>MongoDB</p>
-                        <p>Firebase</p>
-                        <p class="highlight">AWS (EC2, S3)</p>
-                        <p>AWS Lambda</p>
-                    </div>
-                </div>
-        
-                <div class="skills-inside">
-                    <h3><i class="fa-solid fa-toolbox"></i> Tools & Core</h3>
-                    <div class="chip-container">
-                        <p>Git & GitHub</p>
-                        <p>Postman</p>
-                        <p>VS Code</p>
-                        <p>Data Structures</p>
-                        <p>RESTful APIs</p>
-                        <p>Responsive Design</p>
-                    </div>
-                </div>
-        
+        <div class="flexible-class">
+          <!-- Project 1: GitKarma -->
+          <article class="projects-all">
+            <div class="img-wrapper">
+              <img
+                src="Images/gitkarma.png"
+                alt="GitKarma distributed developer analytics platform preview"
+                loading="lazy"
+                onerror="
+                  this.onerror = null;
+                  this.parentElement.classList.add('img-fallback');
+                  this.remove();
+                "
+              />
+              <div class="fallback-label"><span>GitKarma</span></div>
             </div>
-        </section>
-
-        <section class="about-me" id="about-me">
-            <h2>About Me</h2>
-            <div class="about-me-content">
-                <p class="about-intro">
-                    Hello! I'm <span class="highlight-static">Piyush</span>.
-                    I’m a developer who loves bridging the gap between beautiful interfaces and robust logic.
-                    I am a <span>Full Stack Developer</span> currently expanding my toolkit into <span>Backend Engineering</span>
-                    and <span>Machine Learning</span> to build smarter, more data-driven applications. Beyond my own projects,
-                    I am deeply invested in the developer community, helping fellow students master the fundamentals of programming.
-                </p>
-                <div class="quote-div">
-                    <p>"Always code as if the person who ends up maintaining your code will be a violent psychopath who knows where you live."</p>
-                    <span class="quote-writer">— John Woods</span>
-                </div>
+            <div class="project-info">
+              <div class="project-header">
+                <h3 class="project-title">GitKarma</h3>
+                <span class="project-meta">Distributed Systems</span>
+              </div>
+              <p class="project-content">
+                Decoupled open-source developer percentile engine using Redis
+                &amp; BullMQ background workers, Server-Sent Events (SSE) for
+                real-time progress streaming, and dual-tier Redis rate limiting.
+              </p>
+              <div class="tech-stack">
+                <span class="project-lang">Node.js</span>
+                <span class="project-lang">Redis</span>
+                <span class="project-lang">BullMQ</span>
+                <span class="project-lang">React</span>
+                <span class="project-lang">MongoDB</span>
+                <span class="project-lang">SSE</span>
+              </div>
+              <div class="project-actions">
+                <a
+                  href="http://gitkarma-score.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-action btn-live"
+                >
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Live
+                  Demo
+                </a>
+                <a
+                  href="https://github.com/Piyushtiwari919/GitKarma"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-action btn-code"
+                >
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+              </div>
             </div>
-        </section>
+          </article>
 
-        <section class="contact-me" id="contact-id">
-            <h2>Get In Touch</h2>
-            <div class="contact-card">
-                <p class="contact-text">
-                    I'm interested in Internships and Freelance opportunities. Have a question or want to work together?
-                </p>
-                <div class="contact-buttons">
-                    <a href="https://www.linkedin.com/in/piyush-tiwari919/" class="social-btn linkedin"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
-                    <a href="https://github.com/Piyushtiwari919" class="social-btn github"><i class="fa-brands fa-github"></i> GitHub</a>
-                    <a href="mailto:piyushtiwari919921@gmail.com" class="social-btn email"><i class="fa-solid fa-envelope"></i> Email Me</a>
-                </div>
+          <!-- Project 2: SynapseSync -->
+          <article class="projects-all">
+            <div class="img-wrapper">
+              <img
+                src="Images/synapsesync.png"
+                alt="SynapseSync real-time social networking platform preview"
+                loading="lazy"
+                onerror="
+                  this.onerror = null;
+                  this.parentElement.classList.add('img-fallback');
+                  this.remove();
+                "
+              />
+              <div class="fallback-label"><span>SynapseSync</span></div>
             </div>
-        </section>
+            <div class="project-info">
+              <div class="project-header">
+                <h3 class="project-title">SynapseSync</h3>
+                <span class="project-meta">Real-Time Full Stack</span>
+              </div>
+              <p class="project-content">
+                Real-time social networking platform with Socket.io messaging
+                &amp; live notifications, silent JWT refresh via Axios
+                interceptors, and a normalized MongoDB follower graph.
+              </p>
+              <div class="tech-stack">
+                <span class="project-lang">React</span>
+                <span class="project-lang">Redux Toolkit</span>
+                <span class="project-lang">Node.js</span>
+                <span class="project-lang">MongoDB</span>
+                <span class="project-lang">Socket.io</span>
+              </div>
+              <div class="project-actions">
+                <a
+                  href="https://synapsesync.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-action btn-live"
+                >
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Live
+                  Demo
+                </a>
+                <a
+                  href="https://github.com/Piyushtiwari919/SynapseSync"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-action btn-code"
+                >
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </article>
 
+          <!-- Project 3: SurTaal -->
+          <article class="projects-all">
+            <div class="img-wrapper">
+              <img
+                src="Images/surtaal.png"
+                alt="SurTaal interactive Indian harmonium web app preview"
+                loading="lazy"
+                onerror="
+                  this.onerror = null;
+                  this.parentElement.classList.add('img-fallback');
+                  this.remove();
+                "
+              />
+              <div class="fallback-label"><span>SurTaal</span></div>
+            </div>
+            <div class="project-info">
+              <div class="project-header">
+                <h3 class="project-title">SurTaal</h3>
+                <span class="project-meta">Web Audio</span>
+              </div>
+              <p class="project-content">
+                Playful, realistic Indian harmonium and Sargam learning web
+                application engineered with synthesized multi-reed acoustics
+                directly in the browser.
+              </p>
+              <div class="tech-stack">
+                <span class="project-lang">React</span>
+                <span class="project-lang">TypeScript</span>
+                <span class="project-lang">Web Audio API</span>
+              </div>
+              <div class="project-actions">
+                <a
+                  href="https://surtaal-raag.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-action btn-live"
+                >
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Live
+                  Demo
+                </a>
+                <a
+                  href="https://github.com/Piyushtiwari919/SurTaal"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-action btn-code"
+                >
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Compact Earlier Projects Archive -->
+        <div class="earlier-projects">
+          <div class="earlier-header">
+            <h3>Earlier Projects</h3>
+            <a href="projects.html" class="earlier-all-link"
+              >Browse full archive &rarr;</a
+            >
+          </div>
+          <ul class="archive-list">
+            <li class="archive-item">
+              <div class="archive-main">
+                <span class="archive-title">EchoStream AI</span>
+                <span class="archive-desc"
+                  >AI-native media discovery engine using Google Gemini API,
+                  Node.js proxy caching, and Redux Toolkit.</span
+                >
+              </div>
+              <div class="archive-links">
+                <span class="archive-stack"
+                  >React &middot; Node.js &middot; Gemini API</span
+                >
+                <a
+                  href="https://github.com/Piyushtiwari919/EchoStream"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="EchoStream GitHub"
+                >
+                  <i class="fa-brands fa-github"></i> Code
+                </a>
+              </div>
+            </li>
+            <li class="archive-item">
+              <div class="archive-main">
+                <span class="archive-title">Weather App</span>
+                <span class="archive-desc"
+                  >Responsive global weather forecasting interface built with
+                  vanilla web fundamentals.</span
+                >
+              </div>
+              <div class="archive-links">
+                <span class="archive-stack"
+                  >HTML &middot; CSS &middot; JavaScript</span
+                >
+                <a
+                  href="https://weather-web-app-theta-silk.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Weather App Live Demo"
+                >
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Live
+                </a>
+                <a
+                  href="https://github.com/Piyushtiwari919/weather-web-app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Weather App GitHub"
+                >
+                  <i class="fa-brands fa-github"></i> Code
+                </a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Technical Skills Section (Resume-Aligned 2x2 Grid) -->
+      <section class="my-skills" id="skills">
+        <h2>Technical Skills</h2>
+        <div class="skills-div">
+          <div class="skills-inside">
+            <h3><i class="fa-solid fa-code"></i> Languages</h3>
+            <div class="chip-container">
+              <span class="skill-chip highlight">TypeScript</span>
+              <span class="skill-chip highlight">JavaScript (ES6+)</span>
+              <span class="skill-chip highlight">Python</span>
+              <span class="skill-chip">C++</span>
+              <span class="skill-chip">SQL</span>
+              <span class="skill-chip">HTML5 / CSS3</span>
+            </div>
+          </div>
+
+          <div class="skills-inside">
+            <h3><i class="fa-solid fa-layer-group"></i> Frontend</h3>
+            <div class="chip-container">
+              <span class="skill-chip highlight">React.js</span>
+              <span class="skill-chip">Redux Toolkit</span>
+              <span class="skill-chip">Tailwind CSS</span>
+              <span class="skill-chip">Material UI</span>
+            </div>
+          </div>
+
+          <div class="skills-inside">
+            <h3><i class="fa-solid fa-server"></i> Backend &amp; Databases</h3>
+            <div class="chip-container">
+              <span class="skill-chip highlight">Node.js</span>
+              <span class="skill-chip">Express.js</span>
+              <span class="skill-chip">FastAPI</span>
+              <span class="skill-chip highlight">MongoDB</span>
+              <span class="skill-chip highlight">Redis</span>
+              <span class="skill-chip">BullMQ</span>
+              <span class="skill-chip">Socket.io</span>
+              <span class="skill-chip">RESTful APIs</span>
+              <span class="skill-chip">JWT</span>
+              <span class="skill-chip">Firebase</span>
+            </div>
+          </div>
+
+          <div class="skills-inside">
+            <h3><i class="fa-solid fa-cloud"></i> DevOps &amp; Architecture</h3>
+            <div class="chip-container">
+              <span class="skill-chip highlight">AWS (EC2, S3)</span>
+              <span class="skill-chip">Docker</span>
+              <span class="skill-chip">Git &amp; GitHub</span>
+              <span class="skill-chip">Linux</span>
+              <span class="skill-chip">Microservices</span>
+              <span class="skill-chip">SSE</span>
+              <span class="skill-chip">Railway</span>
+              <span class="skill-chip">Vercel</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Writing / Technical Articles Section -->
+      <section class="writing-section" id="writing">
+        <h2>Writing</h2>
+        <p class="section-subcopy">
+          Engineering deep dives on backend architecture, caching, and
+          production streaming.
+        </p>
+        <div class="writing-list">
+          <a
+            href="https://medium.com/@piyushtiwari919921/scaling-background-jobs-real-world-caching-with-redis-and-bullmq-7ed68632d203"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="writing-card"
+          >
+            <div class="writing-meta">
+              <span class="platform-tag"
+                ><i class="fa-brands fa-medium"></i> Medium</span
+              >
+              <span class="writing-topic">Backend &amp; Caching</span>
+            </div>
+            <h3 class="writing-title">
+              Scaling Background Jobs: Real-World Caching with Redis and BullMQ
+            </h3>
+            <p class="writing-excerpt">
+              Lessons from decoupling compute-heavy workloads into isolated
+              worker queues without blocking the main API thread.
+            </p>
+            <span class="writing-read"
+              >Read article
+              <i class="fa-solid fa-arrow-up-right-from-square"></i
+            ></span>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/pulse/streaming-ai-production-why-sse-vs-websockets-your-biggest-tiwari-hemlf/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="writing-card"
+          >
+            <div class="writing-meta">
+              <span class="platform-tag"
+                ><i class="fa-brands fa-linkedin"></i> LinkedIn</span
+              >
+              <span class="writing-topic">System Design</span>
+            </div>
+            <h3 class="writing-title">
+              Streaming AI in Production: Why SSE vs. WebSockets is Your Biggest
+              Infrastructure Decision
+            </h3>
+            <p class="writing-excerpt">
+              A practical architectural breakdown of unidirectional streaming,
+              reconnection handling, and infrastructure trade-offs.
+            </p>
+            <span class="writing-read"
+              >Read article
+              <i class="fa-solid fa-arrow-up-right-from-square"></i
+            ></span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Achievements, Open Source & Certifications Section -->
+      <section class="achievements-section" id="achievements">
+        <h2>Achievements &amp; Open Source</h2>
+        <div class="achievements-grid">
+          <article class="achievement-card">
+            <div class="achievement-top">
+              <span class="achievement-badge">5th / 160 Teams</span>
+              <a
+                href="https://github.com/HowSuyash/Diplo"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-ext-link"
+              >
+                <i class="fa-brands fa-github"></i> Diplo Repo
+              </a>
+            </div>
+            <h3>IIIT Delhi 24-Hour Hackathon</h3>
+            <p>
+              Placed 5th out of 160 competing teams for building
+              <strong>Diplo</strong> under a 24-hour shipping sprint.
+            </p>
+          </article>
+
+          <article class="achievement-card">
+            <div class="achievement-top">
+              <span class="achievement-badge"
+                >2nd Place &middot; Runner-Up</span
+              >
+            </div>
+            <h3>AI HackMatrix &mdash; Chandigarh University</h3>
+            <p>
+              Runner-Up for engineering <strong>Smart Krishi Mitra</strong>, an
+              AI-driven agricultural advisory platform.
+            </p>
+          </article>
+
+          <article class="achievement-card">
+            <div class="achievement-top">
+              <span class="achievement-badge">Open Source</span>
+              <span class="achievement-date">Apr &ndash; May 2026</span>
+            </div>
+            <h3>OpenSRE (Tracer-Cloud) Contributor</h3>
+            <p>
+              Built Python
+              <span class="code-span">unittest.mock</span> integration tests for
+              PromQL pipelines and resolved CI/CD CodeQL &amp; Ruff static
+              analysis checks.
+            </p>
+          </article>
+
+          <article class="achievement-card">
+            <div class="achievement-top">
+              <span class="achievement-badge">Algorithms &amp; Cloud</span>
+            </div>
+            <h3>AWS Certified &amp; 700+ DSA Problems</h3>
+            <p>
+              Amazon Web Services (AWS) Certified (Feb 2026). Earned the
+              CodeChef 100-Day Diamond Badge (500+ problems) alongside 200+
+              LeetCode solutions.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- About Me Section -->
+      <section class="about-me" id="about-me">
+        <h2>About Me</h2>
+        <div class="about-me-content">
+          <p class="about-intro">
+            I'm <span>Piyush Tiwari</span>, a B.Tech Computer Science student at
+            ABES Engineering College (Class of 2028). I care about how software
+            behaves under load just as much as how it feels in the
+            browser—whether that means isolating background workers in
+            <span>Redis &amp; BullMQ</span>, keeping auth tokens alive silently,
+            or synthesizing harmonium reeds with the <span>Web Audio API</span>.
+          </p>
+          <blockquote class="quote-div">
+            <p>
+              "Always code as if the person who ends up maintaining your code
+              will be a violent psychopath who knows where you live."
+            </p>
+            <footer class="quote-writer">&mdash; John Woods</footer>
+          </blockquote>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="contact-me" id="contact-id">
+        <h2>Get In Touch</h2>
+        <div class="contact-card">
+          <p class="contact-text">
+            Open to Software Engineering internships, full-stack collaborations,
+            and interesting technical problems.
+          </p>
+          <div class="contact-buttons">
+            <a
+              href="mailto:piyushtiwari919921@gmail.com"
+              class="social-btn email"
+            >
+              <i class="fa-solid fa-envelope"></i> Email Me
+            </a>
+            <button
+              type="button"
+              class="social-btn copy-email-btn"
+              id="copy-email-btn"
+              data-email="piyushtiwari919921@gmail.com"
+            >
+              <i class="fa-regular fa-copy"></i> <span>Copy Email</span>
+            </button>
+            <a
+              href="https://www.linkedin.com/in/piyush-tiwari919/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-btn linkedin"
+            >
+              <i class="fa-brands fa-linkedin"></i> LinkedIn
+            </a>
+            <a
+              href="https://github.com/Piyushtiwari919"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-btn github"
+            >
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer>
-        <div class="footer-content">
-            <div class="footer-left">
-                <p class="footer-name">Piyush Tiwari</p>
-                <p class="footer-role">Building things for the web.</p>
-            </div>
-            <div class="footer-right">
-                &copy; 2026. Made with <i class="fa-solid fa-heart" style="color: #f7ce82;"></i> by Piyush.
-            </div>
+      <div class="footer-content">
+        <div class="footer-left">
+          <p class="footer-name">Piyush Tiwari</p>
+          <p class="footer-role">
+            Full Stack &amp; Distributed Systems Engineer
+          </p>
         </div>
+        <div class="footer-right">
+          &copy; 2026 Piyush Tiwari. Handcrafted in HTML, CSS &amp; JS.
+        </div>
+      </div>
     </footer>
+
     <script src="main.js"></script>
-</body>
+  </body>
 </html>
-
-
-
-
-
-
-
-
-
-

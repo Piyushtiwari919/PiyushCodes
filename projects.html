@@ -1,178 +1,462 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">    
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-    <title>All Projects | Piyush</title>
-    <link rel="shortcut icon" href="Images/projects-icon.png" type="image/x-icon">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Source+Code+Pro:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Complete project archive by Piyush Tiwari — distributed systems, real-time apps, web audio, and frontend experiments."
+    />
+    <title>All Projects | Piyush Tiwari</title>
+    <link
+      rel="shortcut icon"
+      href="Images/projects-icon.png"
+      type="image/x-icon"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Source+Code+Pro:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <aside class="fixed-social-sidebar" aria-label="Social Links">
+      <div class="line-div"></div>
+      <div class="social-icons">
+        <a
+          href="https://www.linkedin.com/in/piyush-tiwari919/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
+          title="LinkedIn"
+        >
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+        <a
+          href="https://github.com/Piyushtiwari919"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+          title="GitHub"
+        >
+          <i class="fa-brands fa-github"></i>
+        </a>
+      </div>
+    </aside>
 
-    <div class="fixed-social-sidebar">
-        <div class="line-div"></div>
-        <div class="social-icons">
-            <a href="https://www.linkedin.com/in/piyush-tiwari919/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
-            <a href="https://github.com/Piyushtiwari919" target="_blank"><i class="fa-brands fa-github"></i></a>
-        </div>
-    </div>
+    <nav class="navbar" aria-label="Primary Navigation">
+      <div class="nav-content">
+        <a href="index.html" class="name-div" aria-label="Piyush Tiwari Home">
+          <p>&lt;Piyush /&gt;</p>
+        </a>
 
-    <nav class="navbar">
-        <div class="nav-content">
-            <div class="name-div">
-                <p>&lt;Piyush /&gt;</p>
-            </div>
-            <div class="menu-toggle" id="mobile-menu">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
-            <div class="location-div">
-                <a href="index.html">Home</a>
-                <a href="index.html#about-me">About</a>
-                <a href="projects.html" class="active">Projects</a>
-                <a href="index.html#contact-id">Contact</a>
-            </div>
+        <button
+          class="menu-toggle"
+          id="mobile-menu"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+
+        <div class="location-div" id="nav-links">
+          <a href="index.html">Home</a>
+          <a href="projects.html" class="active">Projects</a>
+          <a href="index.html#skills">Skills</a>
+          <a href="index.html#writing">Writing</a>
+          <a href="index.html#contact-id">Contact</a>
+          <a
+            href="resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="nav-resume-btn"
+            >Resume</a
+          >
         </div>
+      </div>
     </nav>
 
     <main class="container">
-        
-        <header class="page-header">
-            <h1>All Projects</h1>
-            <p class="page-subtitle">A collection of things I've built with code.</p>
-        </header>
+      <header class="page-header">
+        <a href="index.html" class="back-link"
+          ><i class="fa-solid fa-arrow-left"></i> Back to Home</a
+        >
+        <h1>All Projects</h1>
+        <p class="page-subtitle">
+          Production builds, hackathon sprints, and earlier web experiments.
+        </p>
+      </header>
 
-        <div class="projects-grid">
-            <div class="projects-all">
-                <div class="img-wrapper">
-                    <img src="Images/echostream-img.avif" alt="EchoStream AI Dashboard" onerror="this.src='https://images.unsplash.com/photo-1611162617474-5b21e879e113?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'">
-                </div>
-                
-                <div class="project-info">
-                    <div class="project-header">
-                        <p class="project-title">EchoStream AI</p>
-                        <div class="project-links">
-                            <a href="https://github.com/Piyushtiwari919/EchoStream" target="_blank" title="View Code"><i class="fa-brands fa-github"></i></a>
-                        </div>
-                    </div>
-                    
-                    <p class="project-content">
-                        An intelligent media discovery platform that solves "choice paralysis." It uses <strong>Google Gemini AI</strong> to reason with user intent, offering context-aware recommendations beyond simple genre matching.
-                    </p>
-                    
-                    <div class="tech-stack">
-                        <span class="project-lang">React + Vite</span>
-                        <span class="project-lang">Gemini AI</span>
-                        <span class="project-lang">Redux</span>
-                        <span class="project-lang">Tailwind</span>
-                    </div>
-                </div>
+      <div class="projects-grid">
+        <!-- GitKarma -->
+        <article class="projects-all">
+          <div class="img-wrapper">
+            <img
+              src="Images/gitkarma.png"
+              alt="GitKarma preview"
+              loading="lazy"
+              onerror="
+                this.onerror = null;
+                this.parentElement.classList.add('img-fallback');
+                this.remove();
+              "
+            />
+            <div class="fallback-label"><span>GitKarma</span></div>
+          </div>
+          <div class="project-info">
+            <div class="project-header">
+              <h2 class="project-title">GitKarma</h2>
+              <span class="project-meta">Distributed</span>
             </div>
-            
-            <div class="projects-all">
-                <div class="img-wrapper">
-                    <img src="Images/weather-app-img.jpg" alt="Weather App" onerror="this.src='https://images.unsplash.com/photo-1592210454359-9043f067919b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'">
-                </div>
-                <div class="project-info">
-                    <div class="project-header">
-                        <p class="project-title">Weather App</p>
-                        <div class="project-links">
-                            <a href="https://weather-web-app-theta-silk.vercel.app/" target="_blank" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                            <a href="https://github.com/Piyushtiwari919/weather-web-app" title="View Code"><i class="fa-brands fa-github"></i></a>
-                        </div>
-                    </div>
-                    <p class="project-content">A responsive web application that forecasts weather conditions for any location globally.</p>
-                    <div class="tech-stack">
-                        <span class="project-lang">HTML</span>
-                        <span class="project-lang">CSS</span>
-                        <span class="project-lang">JS</span>
-                    </div>
-                </div>
+            <p class="project-content">
+              Decoupled open-source developer percentile engine powered by
+              Redis, BullMQ workers, Server-Sent Events (SSE), and dual-tier
+              rate limiting.
+            </p>
+            <div class="tech-stack">
+              <span class="project-lang">Node.js</span>
+              <span class="project-lang">Redis</span>
+              <span class="project-lang">BullMQ</span>
+              <span class="project-lang">React</span>
+              <span class="project-lang">SSE</span>
             </div>
+            <div class="project-actions">
+              <a
+                href="http://gitkarma-score.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-action btn-live"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+              </a>
+              <a
+                href="https://github.com/Piyushtiwari919/GitKarma"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-action btn-code"
+              >
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </article>
 
-            <div class="projects-all">
-                <div class="img-wrapper">
-                    <img src="Images/Personal-dashboard-img.png" alt="Personal Dashboard" onerror="this.src='https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'">
-                </div>
-                <div class="project-info">
-                    <div class="project-header">
-                        <p class="project-title">Personal Dashboard</p>
-                        <div class="project-links">
-                            <a href="https://github.com/Piyushtiwari919/Personal-Dashboard" target="_blank" title="View Code"><i class="fa-brands fa-github"></i></a>
-                        </div>
-                    </div>
-                    <p class="project-content">A productivity dashboard to manage daily tasks and links in one centralized place.</p>
-                    <div class="tech-stack">
-                        <span class="project-lang">JavaScript</span>
-                        <span class="project-lang">CSS</span>
-                    </div>
-                </div>
+        <!-- SynapseSync -->
+        <article class="projects-all">
+          <div class="img-wrapper">
+            <img
+              src="Images/synapsesync.png"
+              alt="SynapseSync preview"
+              loading="lazy"
+              onerror="
+                this.onerror = null;
+                this.parentElement.classList.add('img-fallback');
+                this.remove();
+              "
+            />
+            <div class="fallback-label"><span>SynapseSync</span></div>
+          </div>
+          <div class="project-info">
+            <div class="project-header">
+              <h2 class="project-title">SynapseSync</h2>
+              <span class="project-meta">Real-Time</span>
             </div>
-
-            <div class="projects-all">
-                <div class="img-wrapper">
-                    <img src="Images/tic-tac-img.jpg" alt="Tic Tac Toe" onerror="this.src='https://images.unsplash.com/photo-1611162617474-5b21e879e113?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'">
-                </div>
-                <div class="project-info">
-                    <div class="project-header">
-                        <p class="project-title">Tic Tac Toe</p>
-                        <div class="project-links">
-                            <a href="https://github.com/Piyushtiwari919/Tic-tac-toe" target="_blank" title="View Code"><i class="fa-brands fa-github"></i></a>
-                        </div>
-                    </div>
-                    <p class="project-content">A classic game implementation with clean logic and a user-friendly interface.</p>
-                    <div class="tech-stack">
-                        <span class="project-lang">Game Logic</span>
-                        <span class="project-lang">JS</span>
-                    </div>
-                </div>
+            <p class="project-content">
+              Full-stack social platform featuring Socket.io live messaging,
+              Axios silent JWT refresh interceptors, and Redux Toolkit state
+              sync.
+            </p>
+            <div class="tech-stack">
+              <span class="project-lang">React</span>
+              <span class="project-lang">Node.js</span>
+              <span class="project-lang">MongoDB</span>
+              <span class="project-lang">Socket.io</span>
             </div>
-
-            <div class="projects-all">
-                <div class="img-wrapper">
-                    <img src="Images/Bored-Bot-img.png" alt="Bored Bot" onerror="this.src='https://images.unsplash.com/photo-1531746790731-6c087fecd65a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'">
-                </div>
-                <div class="project-info">
-                    <div class="project-header">
-                        <p class="project-title">Bored Bot API</p>
-                        <div class="project-links">
-                            <a href="https://happy-bot.netlify.app/" target="_blank" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                        </div>
-                    </div>
-                    <p class="project-content">Fetches random activities from an API to cure boredom. Great for learning Async/Await.</p>
-                    <div class="tech-stack">
-                        <span class="project-lang">API</span>
-                        <span class="project-lang">Fetch</span>
-                        <span class="project-lang">JS</span>
-                    </div>
-                </div>
+            <div class="project-actions">
+              <a
+                href="https://synapsesync.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-action btn-live"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+              </a>
+              <a
+                href="https://github.com/Piyushtiwari919/SynapseSync"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-action btn-code"
+              >
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
             </div>
+          </div>
+        </article>
 
-        </div>
+        <!-- SurTaal -->
+        <article class="projects-all">
+          <div class="img-wrapper">
+            <img
+              src="Images/surtaal.png"
+              alt="SurTaal preview"
+              loading="lazy"
+              onerror="
+                this.onerror = null;
+                this.parentElement.classList.add('img-fallback');
+                this.remove();
+              "
+            />
+            <div class="fallback-label"><span>SurTaal</span></div>
+          </div>
+          <div class="project-info">
+            <div class="project-header">
+              <h2 class="project-title">SurTaal</h2>
+              <span class="project-meta">Web Audio</span>
+            </div>
+            <p class="project-content">
+              Playful, realistic Indian harmonium &amp; Sargam learning web app
+              built with React, TypeScript, and the Web Audio API.
+            </p>
+            <div class="tech-stack">
+              <span class="project-lang">React</span>
+              <span class="project-lang">TypeScript</span>
+              <span class="project-lang">Web Audio API</span>
+            </div>
+            <div class="project-actions">
+              <a
+                href="https://surtaal-raag.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-action btn-live"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+              </a>
+              <a
+                href="https://github.com/Piyushtiwari919/SurTaal"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-action btn-code"
+              >
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- EchoStream AI -->
+        <article class="projects-all">
+          <div class="img-wrapper">
+            <img
+              src="Images/echostream-img.avif"
+              alt="EchoStream AI Dashboard"
+              loading="lazy"
+            />
+          </div>
+          <div class="project-info">
+            <div class="project-header">
+              <h2 class="project-title">EchoStream AI</h2>
+              <span class="project-meta">Earlier</span>
+            </div>
+            <p class="project-content">
+              AI-native media discovery engine using Google Gemini API to
+              convert natural language queries into structured recommendations.
+            </p>
+            <div class="tech-stack">
+              <span class="project-lang">React</span>
+              <span class="project-lang">Node.js</span>
+              <span class="project-lang">Gemini API</span>
+              <span class="project-lang">Redux</span>
+            </div>
+            <div class="project-actions">
+              <a
+                href="https://github.com/Piyushtiwari919/EchoStream"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-action btn-code"
+              >
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Weather App -->
+        <article class="projects-all">
+          <div class="img-wrapper">
+            <img
+              src="Images/weather-app-img.jpg"
+              alt="Weather App"
+              loading="lazy"
+            />
+          </div>
+          <div class="project-info">
+            <div class="project-header">
+              <h2 class="project-title">Weather App</h2>
+              <span class="project-meta">Earlier</span>
+            </div>
+            <p class="project-content">
+              Responsive web application forecasting real-time weather
+              conditions for any location globally.
+            </p>
+            <div class="tech-stack">
+              <span class="project-lang">HTML</span>
+              <span class="project-lang">CSS</span>
+              <span class="project-lang">JavaScript</span>
+            </div>
+            <div class="project-actions">
+              <a
+                href="https://weather-web-app-theta-silk.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-action btn-live"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+              </a>
+              <a
+                href="https://github.com/Piyushtiwari919/weather-web-app"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-action btn-code"
+              >
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Personal Dashboard -->
+        <article class="projects-all">
+          <div class="img-wrapper">
+            <img
+              src="Images/Personal-dashboard-img.png"
+              alt="Personal Dashboard"
+              loading="lazy"
+            />
+          </div>
+          <div class="project-info">
+            <div class="project-header">
+              <h2 class="project-title">Personal Dashboard</h2>
+              <span class="project-meta">Earlier</span>
+            </div>
+            <p class="project-content">
+              Minimal productivity dashboard to organize daily tasks and quick
+              links in one centralized browser tab.
+            </p>
+            <div class="tech-stack">
+              <span class="project-lang">JavaScript</span>
+              <span class="project-lang">CSS</span>
+            </div>
+            <div class="project-actions">
+              <a
+                href="https://github.com/Piyushtiwari919/Personal-Dashboard"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-action btn-code"
+              >
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tic Tac Toe -->
+        <article class="projects-all">
+          <div class="img-wrapper">
+            <img
+              src="Images/tic-tac-img.jpg"
+              alt="Tic Tac Toe"
+              loading="lazy"
+            />
+          </div>
+          <div class="project-info">
+            <div class="project-header">
+              <h2 class="project-title">Tic Tac Toe</h2>
+              <span class="project-meta">Earlier</span>
+            </div>
+            <p class="project-content">
+              Classic two-player game implementation with clean win-state
+              detection and a responsive board UI.
+            </p>
+            <div class="tech-stack">
+              <span class="project-lang">Game Logic</span>
+              <span class="project-lang">JavaScript</span>
+            </div>
+            <div class="project-actions">
+              <a
+                href="https://github.com/Piyushtiwari919/Tic-tac-toe"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-action btn-code"
+              >
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Bored Bot -->
+        <article class="projects-all">
+          <div class="img-wrapper">
+            <img
+              src="Images/Bored-Bot-img.png"
+              alt="Bored Bot API"
+              loading="lazy"
+            />
+          </div>
+          <div class="project-info">
+            <div class="project-header">
+              <h2 class="project-title">Bored Bot API</h2>
+              <span class="project-meta">Earlier</span>
+            </div>
+            <p class="project-content">
+              Lightweight async/await exercise fetching random activity ideas
+              from a public REST API.
+            </p>
+            <div class="tech-stack">
+              <span class="project-lang">Fetch API</span>
+              <span class="project-lang">JavaScript</span>
+            </div>
+            <div class="project-actions">
+              <a
+                href="https://happy-bot.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-action btn-live"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
     </main>
 
     <footer>
-        <div class="footer-content">
-            <div class="footer-left">
-                <p class="footer-name">Piyush Tiwari</p>
-                <p class="footer-role">Building things for the web.</p>
-            </div>
-            <div class="footer-right">
-                &copy; 2026. Made with <i class="fa-solid fa-heart" style="color: #f7ce82;"></i> by Piyush.
-            </div>
+      <div class="footer-content">
+        <div class="footer-left">
+          <p class="footer-name">Piyush Tiwari</p>
+          <p class="footer-role">
+            Full Stack &amp; Distributed Systems Engineer
+          </p>
         </div>
+        <div class="footer-right">
+          &copy; 2026 Piyush Tiwari. Handcrafted in HTML, CSS &amp; JS.
+        </div>
+      </div>
     </footer>
+
     <script src="main.js"></script>
-</body>
+  </body>
 </html>
-
-
-
-
-
-
